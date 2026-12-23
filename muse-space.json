@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "婚礼筹备台",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "婚礼筹备",
+    "宾客RSVP",
+    "婚礼预算",
+    "倒计时"
+  ],
+  "summary": "宾客RSVP、供应商预算与婚礼倒计时",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "婚礼宾客RSVP供应商预算倒计时",
+  "entry": "client/dist/index.html",
+  "name": "婚礼筹备台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wedding-planner"
+}
